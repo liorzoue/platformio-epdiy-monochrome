@@ -23,7 +23,7 @@
     [
         {
             "name": "epdiy",
-            "version": "https://github.com/liorzoue/epdiy.git#idf6-2"
+            "version": "https://github.com/liorzoue/epdiy.git#idf6-3"
         }
     ],
     "frameworks": "*",
